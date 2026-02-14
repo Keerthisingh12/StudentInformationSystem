@@ -1,0 +1,35 @@
+Test Input 1 – Add Student
+ID: S005
+Name: Arjun
+Age: 23
+Grade: 81
+Contact: 9123456780
+
+Test Input 2 – View Students
+Action:
+Select option 2 from menu
+
+Test Input 3 – Invalid Name
+Name: Arjun123
+
+Test Input 4 – Invalid Age
+Age: -4
+
+Test Input 5 – Invalid Grade
+Grade: abc
+
+Test Input 6 – Invalid Contact
+Contact: 12345
+
+Test Input 7 – Search Student
+ID: S001
+
+Test Input 8 – Delete Student
+ID: S002
+
+Test Input 9 – Update Student
+ID: S003
+New Name: Karan Patel
+New Age: 20
+New Grade: 82
+New Contact: 9876501234
